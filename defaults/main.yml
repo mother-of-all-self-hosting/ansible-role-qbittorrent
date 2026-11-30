@@ -28,7 +28,7 @@ qbittorrent_download_bind_path: "/downloads"
 # The qBittorrent version, derived from the image tag below.
 qbittorrent_version: "{{ qbittorrent_container_image_tag | regex_replace('-lt2-\\d+$', '') | regex_replace('-\\d+$', '') }}"
 
-qbittorrent_arch: amd64
+qbittorrent_architecture: amd64
 
 qbittorrent_uid: ""
 qbittorrent_gid: ""
