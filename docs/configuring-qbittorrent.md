@@ -64,7 +64,7 @@ After adjusting the hostname, make sure to adjust your DNS records to point the 
 To become an "active node", add the following configuration to your `vars.yml` file, and configure port-forwarding in your router:
 
 ```yaml
-qbittorrent_container_torrenting_bind_port: "{{ qbittorrent_container_torrenting_port }}"
+qbittorrent_container_torrenting_host_bind_port: "{{ qbittorrent_container_torrenting_port }}"
 ```
 
 ### Extending the configuration
